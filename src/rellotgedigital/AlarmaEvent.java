@@ -4,6 +4,8 @@
  */
 package rellotgedigital;
 
+import java.util.EventObject;
+
 /**
  *
  * @author tabletdenmarc
