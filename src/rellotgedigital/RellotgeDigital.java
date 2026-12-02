@@ -8,6 +8,7 @@ import java.awt.Font;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
+import javax.swing.JLabel;
 import javax.swing.JPanel;
 
 
@@ -26,6 +27,10 @@ public class RellotgeDigital extends JPanel {
     private int minutAlarma = 0;
     
     private String missatgeAlarma = "Alarma activada.";
+    
+    //Components visuals
+    
+    private final JLabel etiquetaHora;
     
     
 }
