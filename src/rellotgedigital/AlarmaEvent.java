@@ -10,6 +10,14 @@ import java.util.EventObject;
  *
  * @author tabletdenmarc
  */
-public class AlarmaEvent {
+public class AlarmaEvent extends EventObject {
     
+    private final String missatge;
+    
+    public AlarmaEvent(Object source, String missatge) {
+        super(source);
+        this.missatge = missatge;
+    }
+    
+     
 }
