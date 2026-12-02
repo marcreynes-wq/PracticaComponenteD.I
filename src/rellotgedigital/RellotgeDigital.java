@@ -4,10 +4,28 @@
  */
 package rellotgedigital;
 
+import java.awt.Font;
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
+import javax.swing.JPanel;
+
+
 /**
  *
  * @author tabletdenmarc
  */
-public class RellotgeDigital {
+public class RellotgeDigital extends JPanel {
+    
+    //Propietats del component
+    
+    private boolean format24Hores = true;
+    private boolean alarmaActivada = false;
+    
+    private int horaAlarma = 0;
+    private int minutAlarma = 0;
+    
+    private String missatgeAlarma = "Alarma activada.";
+    
     
 }
