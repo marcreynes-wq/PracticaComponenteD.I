@@ -4,10 +4,15 @@
  */
 package rellotgedigital;
 
+
+import java.util.EventListener;
+
 /**
  *
  * @author tabletdenmarc
  */
-public interface AlarmaListener {
+public interface AlarmaListener extends EventListener{
+    
+    void alarmaActivada(AlarmaEvent event);
     
 }
