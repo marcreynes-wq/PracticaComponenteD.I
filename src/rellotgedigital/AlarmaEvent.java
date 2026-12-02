@@ -19,5 +19,7 @@ public class AlarmaEvent extends EventObject {
         this.missatge = missatge;
     }
     
-     
+    public String getMissatge() {
+        return missatge;
+    }
 }
