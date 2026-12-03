@@ -76,15 +76,45 @@ public class RellotgeDigital extends JPanel {
             
             format = DateTimeFormatter.ofPattern("hh:mm:ss a");
             
-            
         }
         
         etiquetaHora.setText(ara.format(format));
         
         comprovarAlarma(ara);
+    }
+    
+    private void comprovarAlarma(LocalTime ara) {
         
+        if (!alarmaActivada) {
+            
+            alarmaJaActivada = false;
+            ultimaHoraComprovada = ara;
+            
+            return;
+        }
+        boolean coincideix = 
+                ara.getHour() == horaAlarma
+                && ara.getMinute() == minutAlarma;
         
+        boolean nouMinut =
+                ultimaHoraComprovada == null
+                || !coincideix
+                || ultimaHoraComprovada.getHour() != horaAlarma
+                || ultimaHoraComprovada.getMinute() != minutAlarma;
         
+        if (coincideix && nouMinut && !alarmaJaActivada) {
+            
+            alarmaJaActivada = true;
+            
+            generarEsdeveniment();
+        }
+        
+        if (!coincideix) {
+            
+            alarmaJaActivada = false;
+        }
+        
+        ultimaHoraComprovada = ara;
     }
     
     
