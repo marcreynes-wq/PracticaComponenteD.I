@@ -117,5 +117,15 @@ public class RellotgeDigital extends JPanel {
         ultimaHoraComprovada = ara;
     }
     
+    private void generarEsdeveniment() {
+        
+        AlarmaEvent event = new AlarmaEvent(this, missatgeAlarma);
+        
+        for (AlarmaListener listener: listeners) {
+            
+            listener.alarmaActivada(event);
+        }
+    }
     
+    //Mètodes per afegir i eliminaar listeners
 }
