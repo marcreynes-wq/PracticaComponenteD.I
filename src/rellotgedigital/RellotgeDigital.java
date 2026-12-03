@@ -10,6 +10,8 @@ import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
+import javax.swing.SwingConstants;
+import javax.swing.Timer;
 
 
 /**
@@ -31,6 +33,59 @@ public class RellotgeDigital extends JPanel {
     //Components visuals
     
     private final JLabel etiquetaHora;
+    
+    //Timer que actualiza el rellotge cada segon
+    
+    private final Timer timer;
+    
+    //Control de l'alarma
+    
+    private boolean alarmaJaActivada = false;
+    private LocalTime ultimaHoraComprovada = null;
+    
+    //Llista de listeners
+    
+    private final List<AlarmaListener> listeners = new ArrayList<>();
+    
+    public RellotgeDigital() {
+        
+        etiquetaHora = new JLabel();
+        etiquetaHora.setHorizontalAlignment(SwingConstants.CENTER);
+        
+        etiquetaHora.setFont(new Font("Arial", Font.BOLD, 32));
+        
+        add(etiquetaHora);
+        
+        actualitzarHora();
+        
+        timer = Timer(1000, e -> actualitzarHora());
+        
+        timer.start();
+    }
+    
+    private void actualitzarHora() {
+        
+        LocalTime ara = LocalTime.now();
+        
+        DateTimeFormatter format;
+        
+        if (format24Hores) {
+            format = DateTimeFormatter.ofPattern("HH:mm:ss");
+            
+        } else {
+            
+            format = DateTimeFormatter.ofPattern("hh:mm:ss a");
+            
+            
+        }
+        
+        etiquetaHora.setText(ara.format(format));
+        
+        comprovarAlarma(ara);
+        
+        
+        
+    }
     
     
 }
