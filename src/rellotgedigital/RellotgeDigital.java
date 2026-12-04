@@ -128,4 +128,9 @@ public class RellotgeDigital extends JPanel {
     }
     
     //Mètodes per afegir i eliminaar listeners
+    
+    public void addAlarmaListener(AlarmaListener listener) {
+        
+        listeners.add(listener);
+    }
 }
