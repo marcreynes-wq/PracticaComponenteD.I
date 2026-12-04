@@ -28,21 +28,201 @@ public class ProvaRellotge extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        jPanel1 = new javax.swing.JPanel();
+        jPanelPrincipal = new javax.swing.JPanel();
+        jLabelTitol = new javax.swing.JLabel();
+        rellotgeDigital1 = new rellotgedigital.RellotgeDigital();
+        jPanelFormat = new javax.swing.JPanel();
+        jLabelFormat = new javax.swing.JLabel();
+        jCheckBox24Hores = new javax.swing.JCheckBox();
+        jPanelAlarma = new javax.swing.JPanel();
+        jLabelAlarma = new javax.swing.JLabel();
+        jCheckBoxAlarma = new javax.swing.JCheckBox();
+        jLabelHora = new javax.swing.JLabel();
+        jSpinnerHora = new javax.swing.JSpinner();
+        jLabelMinut = new javax.swing.JLabel();
+        jSpinnerMinut = new javax.swing.JSpinner();
+        jLabelMissatge = new javax.swing.JLabel();
+        jTextFieldMissatge = new javax.swing.JTextField();
+        jButtonAlarma = new javax.swing.JButton();
+
+        jPanel1.setBackground(new java.awt.Color(255, 255, 255));
+        jPanel1.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 0, Short.MAX_VALUE)
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 280, Short.MAX_VALUE)
+        );
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+
+        jPanelPrincipal.setBackground(new java.awt.Color(255, 255, 255));
+
+        jLabelTitol.setFont(new java.awt.Font("Arimo", 1, 13)); // NOI18N
+        jLabelTitol.setText("Rellotge Digital");
+
+        rellotgeDigital1.setBackground(new java.awt.Color(255, 255, 255));
+
+        jPanelFormat.setBackground(new java.awt.Color(255, 255, 255));
+        jPanelFormat.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+
+        jLabelFormat.setFont(new java.awt.Font("sansserif", 1, 13)); // NOI18N
+        jLabelFormat.setText("Configuració del rellotge");
+
+        jCheckBox24Hores.setText("Activar format  de 24 hores");
+        jCheckBox24Hores.addActionListener(this::jCheckBox24HoresActionPerformed);
+
+        javax.swing.GroupLayout jPanelFormatLayout = new javax.swing.GroupLayout(jPanelFormat);
+        jPanelFormat.setLayout(jPanelFormatLayout);
+        jPanelFormatLayout.setHorizontalGroup(
+            jPanelFormatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanelFormatLayout.createSequentialGroup()
+                .addGroup(jPanelFormatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jLabelFormat)
+                    .addComponent(jCheckBox24Hores))
+                .addGap(0, 0, Short.MAX_VALUE))
+        );
+        jPanelFormatLayout.setVerticalGroup(
+            jPanelFormatLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanelFormatLayout.createSequentialGroup()
+                .addComponent(jLabelFormat)
+                .addGap(36, 36, 36)
+                .addComponent(jCheckBox24Hores)
+                .addContainerGap(52, Short.MAX_VALUE))
+        );
+
+        jPanelAlarma.setBackground(new java.awt.Color(255, 255, 255));
+        jPanelAlarma.setBorder(javax.swing.BorderFactory.createEtchedBorder());
+
+        jLabelAlarma.setFont(new java.awt.Font("sansserif", 1, 13)); // NOI18N
+        jLabelAlarma.setText("Configuració de l'alarma");
+
+        jCheckBoxAlarma.setText("Activar alarma");
+
+        jLabelHora.setText("HORA");
+
+        jLabelMinut.setText("MINUT");
+
+        jLabelMissatge.setText("Missatge de l'alarma");
+
+        jTextFieldMissatge.setText("És hora de despertar!");
+        jTextFieldMissatge.addActionListener(this::jTextFieldMissatgeActionPerformed);
+
+        jButtonAlarma.setBackground(new java.awt.Color(204, 204, 204));
+        jButtonAlarma.setText("PROGRMAR ALARMA");
+
+        javax.swing.GroupLayout jPanelAlarmaLayout = new javax.swing.GroupLayout(jPanelAlarma);
+        jPanelAlarma.setLayout(jPanelAlarmaLayout);
+        jPanelAlarmaLayout.setHorizontalGroup(
+            jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanelAlarmaLayout.createSequentialGroup()
+                .addGroup(jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanelAlarmaLayout.createSequentialGroup()
+                        .addGroup(jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(jPanelAlarmaLayout.createSequentialGroup()
+                                .addGap(15, 15, 15)
+                                .addComponent(jLabelHora))
+                            .addComponent(jSpinnerHora, javax.swing.GroupLayout.PREFERRED_SIZE, 172, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                        .addGroup(jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jSpinnerMinut, javax.swing.GroupLayout.PREFERRED_SIZE, 184, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(jLabelMinut)))
+                    .addGroup(jPanelAlarmaLayout.createSequentialGroup()
+                        .addContainerGap()
+                        .addGroup(jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(jLabelAlarma)
+                            .addComponent(jCheckBoxAlarma)
+                            .addComponent(jLabelMissatge)
+                            .addComponent(jTextFieldMissatge, javax.swing.GroupLayout.PREFERRED_SIZE, 367, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(0, 17, Short.MAX_VALUE)))
+                .addContainerGap())
+            .addGroup(jPanelAlarmaLayout.createSequentialGroup()
+                .addGap(21, 21, 21)
+                .addComponent(jButtonAlarma, javax.swing.GroupLayout.PREFERRED_SIZE, 325, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+        );
+        jPanelAlarmaLayout.setVerticalGroup(
+            jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanelAlarmaLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabelAlarma)
+                .addGap(18, 18, 18)
+                .addComponent(jCheckBoxAlarma)
+                .addGap(18, 18, 18)
+                .addGroup(jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jLabelHora)
+                    .addComponent(jLabelMinut))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(jPanelAlarmaLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(jSpinnerHora, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jSpinnerMinut, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jLabelMissatge)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jTextFieldMissatge, javax.swing.GroupLayout.PREFERRED_SIZE, 41, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
+                .addComponent(jButtonAlarma)
+                .addContainerGap(23, Short.MAX_VALUE))
+        );
+
+        javax.swing.GroupLayout jPanelPrincipalLayout = new javax.swing.GroupLayout(jPanelPrincipal);
+        jPanelPrincipal.setLayout(jPanelPrincipalLayout);
+        jPanelPrincipalLayout.setHorizontalGroup(
+            jPanelPrincipalLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addComponent(jPanelFormat, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+            .addGroup(jPanelPrincipalLayout.createSequentialGroup()
+                .addGroup(jPanelPrincipalLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(jPanelPrincipalLayout.createSequentialGroup()
+                        .addGap(146, 146, 146)
+                        .addComponent(jLabelTitol))
+                    .addGroup(jPanelPrincipalLayout.createSequentialGroup()
+                        .addGap(125, 125, 125)
+                        .addComponent(rellotgeDigital1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+            .addComponent(jPanelAlarma, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+        );
+        jPanelPrincipalLayout.setVerticalGroup(
+            jPanelPrincipalLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(jPanelPrincipalLayout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(jLabelTitol)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(rellotgeDigital1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addComponent(jPanelFormat, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(jPanelAlarma, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap())
+        );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addComponent(jPanelPrincipal, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addComponent(jPanelPrincipal, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void jCheckBox24HoresActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCheckBox24HoresActionPerformed
+        // TODO add your handling code here:
+        rellotgeDigital1.setFormat24Hores(jCheckBox24Hores.isSelected());
+    }//GEN-LAST:event_jCheckBox24HoresActionPerformed
+
+    private void jTextFieldMissatgeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextFieldMissatgeActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jTextFieldMissatgeActionPerformed
 
     /**
      * @param args the command line arguments
@@ -70,5 +250,22 @@ public class ProvaRellotge extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton jButtonAlarma;
+    private javax.swing.JCheckBox jCheckBox24Hores;
+    private javax.swing.JCheckBox jCheckBoxAlarma;
+    private javax.swing.JLabel jLabelAlarma;
+    private javax.swing.JLabel jLabelFormat;
+    private javax.swing.JLabel jLabelHora;
+    private javax.swing.JLabel jLabelMinut;
+    private javax.swing.JLabel jLabelMissatge;
+    private javax.swing.JLabel jLabelTitol;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JPanel jPanelAlarma;
+    private javax.swing.JPanel jPanelFormat;
+    private javax.swing.JPanel jPanelPrincipal;
+    private javax.swing.JSpinner jSpinnerHora;
+    private javax.swing.JSpinner jSpinnerMinut;
+    private javax.swing.JTextField jTextFieldMissatge;
+    private rellotgedigital.RellotgeDigital rellotgeDigital1;
     // End of variables declaration//GEN-END:variables
 }
