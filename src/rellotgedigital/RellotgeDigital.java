@@ -133,4 +133,9 @@ public class RellotgeDigital extends JPanel {
         
         listeners.add(listener);
     }
+    
+    public void removeAlarmaListener(AlarmaListener listener) {
+        
+        listeners.remove(listener);
+    }
 }
