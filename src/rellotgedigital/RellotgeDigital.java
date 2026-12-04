@@ -5,6 +5,7 @@
 package rellotgedigital;
 
 import java.awt.Font;
+import java.util.List;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
@@ -58,7 +59,7 @@ public class RellotgeDigital extends JPanel {
         
         actualitzarHora();
         
-        timer = Timer(1000, e -> actualitzarHora());
+        timer = new Timer(1000, e -> actualitzarHora());
         
         timer.start();
     }
@@ -202,5 +203,15 @@ public class RellotgeDigital extends JPanel {
         this.missatgeAlarma = missatgeAlarma;
     }
     
+    //Alliberar el Timer si es necessita
     
+    public void aturarRellotge() {
+        
+        timer.stop();
+    }
+    
+    public void iniciarRellotge() {
+        
+        timer.start();
+    }
 }
