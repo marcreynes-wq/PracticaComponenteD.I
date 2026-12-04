@@ -138,4 +138,69 @@ public class RellotgeDigital extends JPanel {
         
         listeners.remove(listener);
     }
+    
+    //Getters i setters de les propietats
+    
+    public boolean isFormat24Hores() {
+        return format24Hores;
+    }
+    
+    public void setFormat24Hores(boolean format24Hores) {
+        
+        this.format24Hores = format24Hores;
+        actualitzarHora();
+    }
+    
+    public boolean isAlarmaActivada() {
+        return alarmaActivada;
+    }
+    
+    public void setAlarmaActivada(boolean alarmaActivada) {
+        
+        this.alarmaActivada = alarmaActivada;
+        alarmaJaActivada = false;
+    }
+    
+    public int getHoraAlarma() {
+        return horaAlarma;
+    }
+    
+    public void setHoraAlarma(int horaAlarma) {
+        
+        if (horaAlarma < 0 || horaAlarma > 23) {
+            
+            throw new IllegalArgumentException("L'hora ha d'estar entre 0 i 23");
+        }
+        
+        this.horaAlarma = horaAlarma;
+        
+        alarmaActivada = false;
+    }
+    
+    public int getMinutAlarma() {
+        return minutAlarma;
+    }
+    
+    public void setMinutAlarma(int minutAlarma) {
+        
+        if (minutAlarma < 0 || minutAlarma > 59) {
+            
+            throw new IllegalArgumentException("El minut ha d'estar entre 0 i 59");
+        }
+        
+        this.minutAlarma = minutAlarma;
+        
+        alarmaJaActivada = false;
+    }
+    
+    public String getMissatgeAlarma() {
+        return missatgeAlarma;
+    }
+    
+    public void setMissatgeAlarma(String missatgeAlarma) {
+        
+        this.missatgeAlarma = missatgeAlarma;
+    }
+    
+    
 }
